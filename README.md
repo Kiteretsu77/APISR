@@ -199,12 +199,12 @@ Please cite us if our work is useful for your research.
 ```
 
 ## Disclaimer
-This project is released for academic use only. We disclaim responsibility for the distribution of the model weight and sample images. Users are solely liable for their actions. 
+The model weights and sample images are for academic use only. We disclaim responsibility for the distribution of the model weight and sample images. Users are solely liable for their actions.
 The project contributors are not legally affiliated with, nor accountable for, users' behaviors.
 
 
 ## License
-This project is released under the [GPL 3.0 license](LICENSE). Also, check the disclaimer.
+Original APISR code is available under [MITNC-1.0](LICENSE). Existing GPL-3.0 grants remain in effect. Third-party code retains its own terms.
 
 
 ## <a name="contact"></a> Contact  📧 
