@@ -401,8 +401,8 @@ class Adaptive_Spatial_Attention(nn.Module):
 
             if self.patches_resolution != _H or self.patches_resolution != _W:
                 mask_tmp = self.calculate_mask(_H, _W)
-                x1_shift = self.attns[0](qkv_0, _H, _W, mask=mask_tmp[0].to(x.device))
-                x2_shift = self.attns[1](qkv_1, _H, _W, mask=mask_tmp[1].to(x.device))
+                x1_shift = self.attns[0](qkv_0, _H, _W, mask=mask_tmp[0].to(device=x.device, dtype=x.dtype))
+                x2_shift = self.attns[1](qkv_1, _H, _W, mask=mask_tmp[1].to(device=x.device, dtype=x.dtype))
             else:
                 x1_shift = self.attns[0](qkv_0, _H, _W, mask=self.attn_mask_0)
                 x2_shift = self.attns[1](qkv_1, _H, _W, mask=self.attn_mask_1)
